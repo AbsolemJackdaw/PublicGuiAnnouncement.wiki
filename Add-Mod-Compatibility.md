@@ -5,6 +5,9 @@
 You can also check out the (not provided) Resource Pack for P.G.A  
 The Structure is as followed > assets\publicguiannouncement\screenrender.json
 
+A second solution is making a PR for [this ](https://github.com/ArtixAllMighty/PublicGuiAnnouncement/blob/master/src/main/resources/screenrender.json) file.  
+I will periodically output new resourcepacks myself with added mod compatibility.  
+
 ## What's inside of the JSON ?   
   
 ``{  
