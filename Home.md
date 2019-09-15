@@ -4,6 +4,7 @@ Welcome to the PublicGuiAnnouncement wiki!
 
 The PGA is a simple, cosmetic mod.   
 It shows the gui your friends or surrounding people are looking at.  
+[Download it at Curse Forge !](https://www.curseforge.com/minecraft/mc-mods/public-gui-announcement)  
  
 
 ### Currently all Vanilla Gui Screens have been implemented.   
