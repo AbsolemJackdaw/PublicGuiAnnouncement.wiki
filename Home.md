@@ -8,7 +8,7 @@ It shows the gui your friends or surrounding people are looking at.
 
 ### Currently all Vanilla Gui Screens have been implemented.   
 
-Check out the tutorial here for adding mod compatibility !  
+Check out the tutorial [here](https://github.com/ArtixAllMighty/PublicGuiAnnouncement/wiki/Add-Mod-Compatibility) for adding mod compatibility !  
 
 The mod is young and I'll gladly welcome commentary and suggestions.  
 Some things to note anyway :  
