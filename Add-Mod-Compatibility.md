@@ -5,30 +5,30 @@
 The Structure is as followed > assets\publicguiannouncement\screenrender.json
 
 A second solution is making a PR for [this ](https://github.com/ArtixAllMighty/PublicGuiAnnouncement/blob/master/src/main/resources/assets/publicguiannouncement/screenrender.json) file.  
-I will periodically output new resourcepacks myself with added mod compatibility.  
+I will periodically merge those Pull Requests for a more global mod friendly use and less need for Resource Packs.  
 
 ## What's inside of the JSON ?   
   
-``{  
- "screens" : [  
-	"InventoryScreen#minecraft:textures/gui/container/inventory.png"  
- ]  
-}``
+``` 
+{
+	"screens" : [{
+			"class" : "net.minecraft.client.gui.screen.inventory.InventoryScreen", 
+			"texture" : "minecraft:textures/gui/container/inventory.png"
+		}]
+} 
+```
 
 the "screens" tag :   
 this tag is searched by the mod to start loading in screens.  
   
-What follows is an array of information :  
-* every piece of information is seperated by a '#'  
+#### What follows is an array of information :  
 
-First argument :  
-* The class name of the container or screen that we will be tracking to open a PGA Screen of.  
-
-Second Argument :  
-* The path of the texture that we are supposed to display.  
+There are two main elements :  
+* "class" : should be the _full class path_ of the container or screen we want to track.  
+* "texture" : should be the formatted Resource Location path. any existing (vanilla, modded or resource pack) path will do.  
   
-This is the basics.  
-This will load in a texture of size 255x255 with a texture size of 176x166.   
+This are the basics.  
+With just these (mandatory) arguments, the mod will load in a texture file of size 255x255 with a texture size of 175x165.   
 This is minecraft's most default size of inventory textures.  
   
 If your texture is any other size , read more bellow the image.  
@@ -36,25 +36,29 @@ If your texture is any other size , read more bellow the image.
 ![](https://i.imgur.com/COIEmij.jpg)  
   
   
-Third  Argument  
-* The X size of the image that needs to be drawn (defaults to 176 if left out)  
+There are Three Secondary arguments :  
+* "size" : defines the size of the texture to draw. if you leave these out, it will resort to the default 175 x 165
+* "texSize" : defines the size of the file. if you leave these out, it will resort to the default 255 x 255
+* "fullSize" : this argument takes priority over both others and cannot be used in conjuction to. This argument, that takes one full number, defines a square file of size X with the same texture size
 
-Fourth Argument  
-* The Y size of the image that needs to be drawn (defaults to 166 if left out)  
+___/!\ "size" and "texSize" can be used individually undependant of one another. "fullSize" should be used when _NOT_ using the two others. They aren't mixable. "fullSize" takes priority over the two others and the mod will ignore "size" and "texSize"___
 
-#### /!\ the previous two arguments can be left out to resort to default sizes.  
-#### if however you wish to add the last two arguments , you _HAVE TO_ fill out the previous two arguments.  
 
-Fifth Argument
-* The X Size of the Texture (defaults to 255)  
-
-Sixth Argument
-* The Y size of the texture (defaults to 255)  
-
-The last 4 arguments are handy when you have a texture that both hasn't got default texture size of file size.  
 A sample of this is the Villager UI Screen :  
 
-``	"MerchantContainer#minecraft:textures/gui/container/villager2.png#276#166#512#256",
-``    
+``` 
+{
+	"screens" : [{
+			"class" : "net.minecraft.client.gui.screen.inventory.InventoryScreen", 
+			"texture" : "minecraft:textures/gui/container/inventory.png"
+		     },{
+			"class" : "net.minecraft.inventory.container.MerchantContainer", 
+			"texture" : "minecraft:textures/gui/container/villager2.png", 
+			"size" : [276, 166], 
+
+			"texSize" : [512, 256]
+		    }]
+}		
+ ```   
 
 ![](https://i.imgur.com/d8XtlgU.png)  
