@@ -63,4 +63,11 @@ A sample of this is the Villager UI Screen :
 }		
  ```   
 
-![](https://i.imgur.com/d8XtlgU.png)  
+![](https://i.imgur.com/d8XtlgU.png)   
+
+# Note To Developers !
+If you want to add native mod support, you can easily do so. 
+The json files can be located in assets/yourmodid/load_screens
+The logic behind the loading of the json files can be found here :
+LINK SOON
+As shown, the resources are loaded by the minecraft resource manager , so after all mods are detected and resources are added to the game.
