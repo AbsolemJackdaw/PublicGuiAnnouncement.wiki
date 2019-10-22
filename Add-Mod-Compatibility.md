@@ -2,7 +2,8 @@
 
 [Create a Resource Pack tutorial](https://minecraft.gamepedia.com/Tutorials/Creating_a_resource_pack)  
 
-The Structure is as followed > assets\publicguiannouncement\screenrender.json
+The structure is flexible :   
+as long as your stuff is in __assets/publicguiannouncement/load_screens__ your json file should be loaded, regarding of name.
 
 A second solution is making a PR for [this ](https://github.com/ArtixAllMighty/PublicGuiAnnouncement/blob/master/src/main/resources/assets/publicguiannouncement/screenrender.json) file.  
 I will periodically merge those Pull Requests for a more global mod friendly use and less need for Resource Packs.  
@@ -25,9 +26,10 @@ this tag is searched by the mod to start loading in screens.
 
 There are two main elements :  
 * "class" : should be the _full class path_ of the container or screen we want to track.  
-* "texture" : should be the formatted Resource Location path. any existing (vanilla, modded or resource pack) path will do.  
+* "texture" : should be the formatted Resource Location path.   
+__any existing (vanilla, modded or resource pack) path will do.__ 
   
-This are the basics.  
+These are the basics.  
 With just these (mandatory) arguments, the mod will load in a texture file of size 255x255 with a texture size of 175x165.   
 This is minecraft's most default size of inventory textures.  
   
