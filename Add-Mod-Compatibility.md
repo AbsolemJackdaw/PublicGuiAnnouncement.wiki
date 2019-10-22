@@ -3,7 +3,7 @@
 [Create a Resource Pack tutorial](https://minecraft.gamepedia.com/Tutorials/Creating_a_resource_pack)  
 
 The structure is flexible :   
-as long as your stuff is in __assets/publicguiannouncement/load_screens__ your json file should be loaded, regarding of name.
+as long as your stuff is in __assets/any_modid_goes/load_screens__ your json file should be loaded, regarding of name.
 
 A second solution is making a PR for [this ](https://github.com/ArtixAllMighty/PublicGuiAnnouncement/blob/master/src/main/resources/assets/publicguiannouncement/screenrender.json) file.  
 I will periodically merge those Pull Requests for a more global mod friendly use and less need for Resource Packs.  
