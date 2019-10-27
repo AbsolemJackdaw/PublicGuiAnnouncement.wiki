@@ -26,6 +26,7 @@
 [Corail Tombstone](https://www.curseforge.com/minecraft/mc-mods/corail-tombstone)  
 ## Mods I haven't been able to submit a correct PR to for various reasons (not open source, not on github)  
 [Custom Selection Box](https://www.curseforge.com/minecraft/mc-mods/custom-selection-box-port)  
+note : custom selection box support has been added as a native feature instead
 
 
 # If you want to help
