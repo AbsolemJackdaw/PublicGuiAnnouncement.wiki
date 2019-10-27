@@ -19,6 +19,7 @@
 [Ping](https://www.curseforge.com/minecraft/mc-mods/ping)  
 [MineMenu](https://www.curseforge.com/minecraft/mc-mods/minemenu)  
 [Paintings++](https://www.curseforge.com/minecraft/mc-mods/paintings)  
+[Toolbelt](https://www.curseforge.com/minecraft/mc-mods/tool-belt)  
 
 # REFUSED  
 ## Mods that have refused integration of compatibility in their own code 
