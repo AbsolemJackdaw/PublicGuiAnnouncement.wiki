@@ -2,7 +2,6 @@
 ## Mods that I have submitted a Pull Request too, and are awaiting validation.  
 [First Aid](https://www.curseforge.com/minecraft/mc-mods/first-aid)  
 [Mystical Agriculture](https://www.curseforge.com/minecraft/mc-mods/mystical-agriculture)  
-[Iron Chests](https://www.curseforge.com/minecraft/mc-mods/iron-chests)  
 [Baubles](https://www.curseforge.com/minecraft/mc-mods/baubles)  
 [Dead Man's Satchel](https://www.curseforge.com/minecraft/mc-mods/sbm-dead-mans-satchel)  
 [WorldHandler](https://www.curseforge.com/minecraft/mc-mods/world-handler-command-gui)  
@@ -23,10 +22,12 @@
 
 # REFUSED  
 ## Mods that have refused integration of compatibility in their own code 
-[Corail Tombstone](https://www.curseforge.com/minecraft/mc-mods/corail-tombstone)  
-## Mods I haven't been able to submit a correct PR to for various reasons (not open source, not on github)  
+[Corail Tombstone](https://www.curseforge.com/minecraft/mc-mods/corail-tombstone)    
+  
+  
+## Mods with Native Support (refusal of PR's or maintainance by authors, or I cannot submit PR)
 [Custom Selection Box](https://www.curseforge.com/minecraft/mc-mods/custom-selection-box-port)  
-note : custom selection box support has been added as a native feature instead
+[Iron Chests](https://www.curseforge.com/minecraft/mc-mods/iron-chests)  
 
 
 # If you want to help
