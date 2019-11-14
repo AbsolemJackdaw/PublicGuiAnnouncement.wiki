@@ -19,6 +19,7 @@
 [MineMenu](https://www.curseforge.com/minecraft/mc-mods/minemenu)  
 [Paintings++](https://www.curseforge.com/minecraft/mc-mods/paintings)  
 [Toolbelt](https://www.curseforge.com/minecraft/mc-mods/tool-belt)  
+[Extra Golems](https://www.curseforge.com/minecraft/mc-mods/extra-golems)  
 
 # REFUSED  
 ## Mods that have refused integration of compatibility in their own code 
