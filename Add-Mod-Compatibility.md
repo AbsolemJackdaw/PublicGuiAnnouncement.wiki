@@ -25,7 +25,7 @@ this tag is searched by the mod to start loading in screens.
 #### What follows is an array of information :  
 
 There are two main elements :  
-* "class" : should be the _full class path_ of the container or screen we want to track.  
+* "class" : should be the _full class path_ of the screen we want to track.  
 * "texture" : should be the formatted Resource Location path.   
 __any existing (vanilla, modded or resource pack) path will do.__ 
   
@@ -54,7 +54,7 @@ A sample of this is the Villager UI Screen :
 			"class" : "net.minecraft.client.gui.screen.inventory.InventoryScreen", 
 			"texture" : "minecraft:textures/gui/container/inventory.png"
 		     },{
-			"class" : "net.minecraft.inventory.container.MerchantContainer", 
+			"class" : "net.minecraft.client.gui.screens.inventory.MerchantScreen", 
 			"texture" : "minecraft:textures/gui/container/villager2.png", 
 			"size" : [276, 166], 
 
